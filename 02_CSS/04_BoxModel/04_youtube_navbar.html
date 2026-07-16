@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar Variations</title>
+
+    <style>
+     body{
+      font-family:Arial, Helvetica, sans-serif;
+      margin:0;
+      padding:20px;
+      background-color: #242424;
+      color:white;
+
+     }
+     .nav-container{
+      margin-bottom:40px;
+     }
+     h2{
+      margin-bottom: 10px;
+     }
+     .nav1{
+      background-color: #f8f9fa;
+      padding :10px;
+     }
+     /* for only those ul who is in nav1 */
+     .nav1 ul{
+      list-style-type:none;
+      margin:0;
+      padding:0;
+      display:flex;
+      justify-content:space-around;
+     }
+     .nav1 li{
+      display:inline;
+
+     }
+     .nav1 a{
+      text-decoration: none;
+      color:#f61818;
+      /* background-color: #d45b04; */
+      padding:5px 15px;
+       position:relative; 
+     }
+     .nav1 .login-btn{
+      background-color:#7b7d82;
+      color:white;
+      padding :5px 15px;
+border-radius:5px ;
+cursor:pointer;
+     }
+     .nav1 .login-btn:hover{
+      background-color: #1F86FF;
+      border:2px solid rgb(6, 6, 6)
+     }
+.nav1 a::after{ /* this is used for underlined hover effect when  you hover*/
+content:"";
+position:absolute;
+height:2px;
+width:100%;
+bottom:0;
+left:0;
+background-color: #1712b6;
+transform:scaleX(0);
+transition :0.3s 
+ease-in-out;
+     }
+     .nav1 a:hover::after{
+      transform:scaleX(1);
+     }
+
+     .nav2{
+      background-color: #2F2F2F;
+      width:200px;
+      padding:20px;
+     }
+     .nav2 ul{
+      list-style-type:none;
+      margin:0;
+      padding:0;
+      
+     }
+     .nav2 li{
+      margin-bottom: 10px;
+     }
+     .nav2 a{
+      text-decoration: none;
+      color:#fff;
+      /* display: block; */
+      padding:10px;
+      width:100%;
+      position :relative;   /*must be for relative position underlined hover*/
+     }
+     .nav2 a:hover{
+      background-color: #3A3A3A;
+     }
+     .nav2 a::after{
+content:"";
+position:absolute;
+height:2px;
+width:100%;
+bottom:0;
+left:0;
+background-color: #1712b6;
+transform:scaleX(0);
+transition :0.3s ease-in-out;
+     }
+     .nav2 a:hover::after{
+      transform:scaleX(1);
+     }
+     .nav2 .login-btn{
+background-color: #F59E0B;
+color:white;
+border:none;
+width:100%;
+padding:10px;
+cursor:pointer;
+
+
+     }
+     .nav2 .login-btn:hover{
+      background-color:#1F86FF;
+      border:1px solid white;
+      margin-left:5px;
+     }
+     .nav3 {
+    background-color: #2F2F2F;
+    padding: 10px 20px;
+}
+
+.nav3 ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav3 li {
+    position: relative;      /* Required for dropdown */
+}
+
+.nav3 a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    position: relative;      /* Required for underline */
+}
+
+/* Underline effect */
+.nav3 a::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background-color: #1712b6;
+    transform: scaleX(0);
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav3 a:hover::after {
+    transform: scaleX(1);
+}
+
+/* Dropdown */
+.nav3 .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    background-color: #3e3e3e;
+}
+
+.nav3 .dropdown-content a {
+    padding: 10px;
+}
+
+.nav3 .dropdown-content a:hover {
+    background-color: #555;
+}
+
+.nav3 .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Login Button */
+.nav3 .login-btn {
+    background-color: #7b7d82;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav3 .login-btn:hover {
+    background-color: #1F86FF;
+    border: 2px solid black;
+}
+     
+     
+      
+    </style>
+  </head>
+  <body>
+    <div class="nav-container">
+      <h2>Variation 1: Horizontal with underline effect</h2>
+      <nav class="nav1">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Products</a></li>
+          <li><button class="login-btn">Login</button></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-container">
+      <h2>Variation 2: Vertical with hover effect</h2>
+      <nav class="nav2">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Products</a></li>
+        </ul>
+        <button class="login-btn">Login</button>
+      </nav>
+    </div>
+
+    <div class="nav-container">
+      <h2>Variation 3: Horizontal with dropdown</h2>
+      <nav class="nav3">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li class="dropdown">
+            <a href="#">About</a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Team</a>
+              <a href="#">Contact</a>
+            </div>
+          </li>
+          <li><a href="#">Products</a></li>
+          <li><button class="login-btn">Login</button></li>
+        </ul>
+      </nav>
+    </div>
+  </body>
+</html>

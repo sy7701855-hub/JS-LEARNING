@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RailConnect Login</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="07_style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="login-box">
+
+            <!-- Logo -->
+            <div class="logo">
+                <i class="fa-solid fa-train"></i>
+            </div>
+
+            <!-- Heading -->
+            <h2>Welcome to RailConnect</h2>
+            <p>Book your train tickets quickly and securely.</p>
+
+            <!-- Login Form -->
+            <form action="#">
+
+                <!-- Google Login -->
+                <button type="button" class="google-btn">
+                    <i class="fa-brands fa-google"></i>
+                    Continue with Google
+                </button>
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <!-- Mobile Number -->
+                <label for="phone">Mobile Number</label>
+
+                <div class="phone-box">
+
+                    <span>+91</span>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your mobile number"
+                        required>
+
+                </div>
+
+                <!-- Terms -->
+                <div class="terms">
+
+                    <input type="checkbox" id="agree" required>
+
+                    <label for="agree">
+                        I agree to the Terms & Conditions
+                    </label>
+
+                </div>
+
+                <!-- OTP Button -->
+                <button type="submit" class="otp-btn">
+                    Send OTP
+                </button>
+
+            </form>
+
+            <!-- Sign Up -->
+            <div class="signup">
+                New User?
+                <a href="#">Register Now</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

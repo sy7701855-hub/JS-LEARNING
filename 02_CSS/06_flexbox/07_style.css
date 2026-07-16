@@ -1,0 +1,360 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=1920");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+}
+
+/* Decorative circles */
+
+body::before{
+    content:"";
+    position:absolute;
+
+    width:900px;
+    height:900px;
+
+    border:2px solid rgba(255,255,255,.15);
+    border-radius:50%;
+
+    top:-300px;
+    left:-250px;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    border:2px solid rgba(255,255,255,.1);
+    border-radius:50%;
+
+    bottom:-250px;
+    right:-180px;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.login-box{
+
+    width:420px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+    color:#fff;
+
+    z-index:10;
+}
+
+.logo{
+
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#ff9800,#ff6b00);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:36px;
+
+    margin-bottom:20px;
+}
+
+h2{
+
+    text-align:center;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+}
+
+p{
+
+    text-align:center;
+
+    color:#ddd;
+
+    margin-bottom:30px;
+
+    font-size:15px;
+}
+
+/* Google Button */
+
+.google-btn{
+
+    width:100%;
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    color:#333;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:12px;
+}
+
+.google-btn i{
+
+    color:#db4437;
+
+    font-size:22px;
+}
+
+.google-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.divider{
+
+    text-align:center;
+
+    margin:28px 0;
+
+    position:relative;
+}
+
+.divider::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:42%;
+
+    height:1px;
+
+    background:rgba(255,255,255,.3);
+
+    left:0;
+    top:50%;
+}
+
+.divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:42%;
+
+    height:1px;
+
+    background:rgba(255,255,255,.3);
+
+    right:0;
+    top:50%;
+}
+
+.divider span{
+
+    background:rgba(255,255,255,.12);
+
+    padding:0 12px;
+
+    color:#fff;
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+}
+
+/* Phone Box */
+
+.phone-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:#fff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    margin-bottom:20px;
+}
+
+.phone-box span{
+
+    background:#ececec;
+
+    color:#333;
+
+    padding:15px 18px;
+
+    font-weight:600;
+}
+
+.phone-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:15px;
+
+    font-size:16px;
+}
+
+/* Terms */
+
+.terms{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:14px;
+
+    margin-bottom:25px;
+}
+
+.terms input{
+
+    width:18px;
+    height:18px;
+}
+
+/* OTP Button */
+
+.otp-btn{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#ff9800,#ff6b00);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.otp-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(255,140,0,.4);
+}
+
+/* Register */
+
+.signup{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#ddd;
+}
+
+.signup a{
+
+    color:#ffb74d;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.signup a:hover{
+
+    text-decoration:underline;
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+.login-box{
+
+    width:100%;
+
+    padding:30px 25px;
+}
+
+}
